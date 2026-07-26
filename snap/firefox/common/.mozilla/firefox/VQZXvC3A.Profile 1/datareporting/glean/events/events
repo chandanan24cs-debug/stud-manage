@@ -1,0 +1,15 @@
+{"timestamp":3602612,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"loadfail_reason":"File doesn't exist.","can_load":"false","glean_timestamp":"1785046611289","path_key":"clean"}}
+{"timestamp":3602647,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"path_key":"recovery","can_load":"true","glean_timestamp":"1785046611324","loadfail_reason":"N/A"}}
+{"timestamp":3602647,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"path_key":"recovery","glean_timestamp":"1785046611325","can_load":"true","loadfail_reason":"N/A"}}
+{"timestamp":3602648,"category":"session_restore","name":"shutdown_success_session_startup","extra":{"shutdown_reason":"final-state-write-incomplete","shutdown_ok":"true","glean_timestamp":"1785046611326"}}
+{"timestamp":3603123,"category":"webcompatreporting","name":"reason_dropdown","extra":{"glean_timestamp":"1785046611801","setting":"required"}}
+{"timestamp":3603659,"category":"profiles.default","name":"updated","extra":{"glean_timestamp":"1785046612337"}}
+{"timestamp":3603769,"category":"nimbus_events","name":"startup_database_consistency","extra":{"store_active_count":"27","total_db_count":"27","db_active_count":"27","glean_timestamp":"1785046612446","trigger":"startup","primary":"database","total_store_count":"27"}}
+{"timestamp":3604154,"category":"jsonfile","name":"load_autofillprofiles","extra":{"glean_timestamp":"1785046612832","value":"error_notfounderror"}}
+{"timestamp":3604181,"category":"doh","name":"state_rollback","extra":{"value":"null","glean_timestamp":"1785046612858"}}
+{"timestamp":3604281,"category":"containers","name":"container_profile_loaded","extra":{"glean_timestamp":"1785046612959","containers":"4"}}
+{"timestamp":3604488,"category":"upgrade_dialog","name":"trigger_reason","extra":{"glean_timestamp":"1785046613166","value":"not-major"}}
+{"timestamp":3605079,"category":"normandy","name":"enroll_failed_nimbus_experiment","extra":{"glean_timestamp":"1785046613756","value":"expand-vertical-tabs-callout-existing-profiles","reason":"feature-conflict"}}
+{"timestamp":3605079,"category":"nimbus_events","name":"enroll_failed","extra":{"glean_timestamp":"1785046613756","experiment":"expand-vertical-tabs-callout-existing-profiles","reason":"feature-conflict"}}
+{"timestamp":3605229,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1785046613906"}}
+{"timestamp":3606644,"category":"doh","name":"state_shutdown","extra":{"value":"null","glean_timestamp":"1785046615321"}}

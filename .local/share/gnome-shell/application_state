@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.Nautilus.desktop" score="3" last-seen="1785047457"/>
+    <application id="org.gnome.Ptyxis.desktop" score="395" last-seen="1785047887"/>
+    <application id="firefox_firefox.desktop" score="1297" last-seen="1785048003"/>
+    <application id="org.gnome.TextEditor.desktop" score="20" last-seen="1785047535"/>
+    <application id="gnome-initial-setup.desktop" score="46" last-seen="1784992840"/>
+    <application id="org.gnome.Settings.desktop" score="0" last-seen="1785043069"/>
+  </context>
+</application-state>
